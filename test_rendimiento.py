@@ -9,5 +9,5 @@ def test_rendimiento_carga():
         assert res["estado"] == "APROBADO"
     t_total = time.time() - t_inicio
     promedio_ms = (t_total / 500) * 1000
-    print(f"\nLatencia promedio: {promedio_ms:.4f} ms")
+    print(f"Latencia promedio: {promedio_ms:.4f} ms")
     assert promedio_ms < 1.0
